@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | Valentino Rossi – The Doctor</title>
+    <link rel="icon" type="image/svg+xml" href="imagenes/favicon.svg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="imagenes/the_doctor.png" alt="Logo The Doctor" height="40">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="tienda.html" aria-current="page">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="text-center container-fluid mb-2">
+            <h1 class="fs-1 fw-normal lh-base mb-3">Nuestros productos</h1>
+            <button type="button" class="btn btn-secondary" data-bs-container="body" data-bs-toggle="popover"
+                data-bs-placement="bottom"
+                data-bs-content="Aquí encontrarás monotrajes y cascos inspirados en los diseños que usó Valentino Rossi."
+                data-bs-trigger="click">Conoce más</button>
+        </div>
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active px-2 px-sm-3" id="monotrajes-tab" data-bs-toggle="tab"
+                    data-bs-target="#monotrajes-tab-pane" type="button" role="tab" aria-controls="monotrajes-tab-pane"
+                    aria-selected="true">
+                    <i class="bi bi-person-standing"></i>
+                    Monotrajes exclusivos
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link px-2 px-sm-3" id="cascos-tab" data-bs-toggle="tab"
+                    data-bs-target="#cascos-tab-pane" type="button" role="tab" aria-controls="cascos-tab-pane"
+                    aria-selected="false">
+                    <i class="bi bi-headset-vr"></i>
+                    Cascos
+                </button>
+            </li>
+        </ul>
+        <div class="tab-content" id="myTabContent">
+            <div class="tab-pane fade show active" id="monotrajes-tab-pane" role="tabpanel" aria-labelledby="monotrajes-tab"
+                tabindex="0">
+                <div class="container-fluid mt-3">
+                    <div class="row g-3">
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-4x3 bg-white rounded-top">
+                                    <img src="imagenes/mono_ducati.png"
+                                        class="card-img-top img-fluid object-fit-contain p-2" alt="Monotraje Ducati">
+                                </div>
+                                <div class="card-body text-center">
+                                    <h2 class="card-title fw-bold h5">Monotraje Ducati VR46</h2>
+                                    <p class="card-text">Diseño inspirado en la etapa de Valentino Rossi con el equipo Ducati.</p>
+                                </div>
+                                <div class="card-footer d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                    <strong>S/ 1,500.00</strong>
+                                    <div class="d-flex gap-2">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip"
+                                            data-bs-placement="top" data-bs-title="Diseño inspirado en Ducati, 2011-2012"
+                                            aria-label="Información del monotraje Ducati">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <a href="#modalDucati" class="btn btn-outline-light btn-sm"
+                                            data-bs-toggle="modal">Ficha</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-4x3 bg-white rounded-top">
+                                    <img src="imagenes/mono_honda.png"
+                                        class="card-img-top img-fluid object-fit-contain p-2" alt="Monotraje Honda">
+                                </div>
+                                <div class="card-body text-center">
+                                    <h2 class="card-title fw-bold h5">Monotraje Honda VR46</h2>
+                                    <p class="card-text">Diseño clásico inspirado en los primeros campeonatos de Valentino Rossi.</p>
+                                </div>
+                                <div class="card-footer d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                    <strong>S/ 1,600.00</strong>
+                                    <div class="d-flex gap-2">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip"
+                                            data-bs-placement="top"
+                                            data-bs-title="Diseño inspirado en Honda Nastro Azzurro"
+                                            aria-label="Información del monotraje Honda">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <a href="#modalHonda" class="btn btn-outline-light btn-sm" data-bs-toggle="modal">Ficha</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-4x3 bg-white rounded-top">
+                                    <img src="imagenes/mono_yamaha.png"
+                                        class="card-img-top img-fluid object-fit-contain p-2" alt="Monotraje Yamaha">
+                                </div>
+                                <div class="card-body text-center">
+                                    <h2 class="card-title fw-bold h5">Monotraje Yamaha VR46</h2>
+                                    <p class="card-text">Diseño inspirado en la reconocida trayectoria de Valentino Rossi con Yamaha.</p>
+                                </div>
+                                <div class="card-footer d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                    <strong>S/ 1,800.00</strong>
+                                    <div class="d-flex gap-2">
+                                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip"
+                                            data-bs-placement="top" data-bs-title="Diseño inspirado en Movistar Yamaha"
+                                            aria-label="Información del monotraje Yamaha">
+                                            <i class="bi bi-info-circle"></i>
+                                        </button>
+                                        <a href="#modalYamaha" class="btn btn-outline-light btn-sm"
+                                            data-bs-toggle="modal">Ficha</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="cascos-tab-pane" role="tabpanel" aria-labelledby="cascos-tab" tabindex="0">
+                <div class="container-fluid mt-3">
+                    <div class="row g-3">
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-4x3 bg-white rounded-top">
+                                    <img src="imagenes/casco1.png" class="card-img-top img-fluid object-fit-contain p-2"
+                                        alt="Casco AGV Soleluna">
+                                </div>
+                                <div class="card-body text-center">
+                                    <h2 class="card-title fw-bold h5">Casco AGV Soleluna</h2>
+                                    <p class="card-text">Diseño inspirado en los tradicionales símbolos del sol y la luna de Valentino Rossi.</p>
+                                </div>
+                                <div class="card-footer d-flex flex-sm-column flex-md-row justify-content-between align-items-center flex-wrap gap-2">
+                                    <strong>S/ 850.00</strong>
+                                    <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#modalSoleluna">Ver especificaciones</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-4x3 bg-white rounded-top">
+                                    <img src="imagenes/casco2.png" class="card-img-top img-fluid object-fit-contain p-2"
+                                        alt="Casco AGV Mugello">
+                                </div>
+                                <div class="card-body text-center">
+                                    <h2 class="card-title fw-bold h5">Casco AGV Mugello</h2>
+                                    <p class="card-text">Diseño inspirado en las ediciones especiales utilizadas por Valentino Rossi en Mugello.</p>
+                                </div>
+                                <div class="card-footer d-flex flex-sm-column flex-md-row justify-content-between align-items-center flex-wrap gap-2">
+                                    <strong>S/ 950.00</strong>
+                                    <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#modalMugello">Ver especificaciones</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-sm-6 col-lg-4">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-4x3 bg-white rounded-top">
+                                    <img src="imagenes/casco3.png" class="card-img-top img-fluid object-fit-contain p-2"
+                                        alt="Casco AGV VR46">
+                                </div>
+                                <div class="card-body text-center">
+                                    <h2 class="card-title fw-bold h5">Casco AGV VR46</h2>
+                                    <p class="card-text">Diseño deportivo con los colores representativos del piloto italiano y su reconocido número 46.</p>
+                                </div>
+                                <div class="card-footer d-flex flex-sm-column flex-md-row justify-content-between align-items-center flex-wrap gap-2">
+                                    <strong>S/ 1,100.00</strong>
+                                    <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal"
+                                        data-bs-target="#modalVR46">Ver especificaciones</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="modalDucati" tabindex="-1" data-bs-theme="dark" aria-labelledby="tituloDucati"
+        aria-hidden="true" role="dialog">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="tituloDucati">Monotraje Ducati VR46</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Diseño inspirado en Valentino Rossi durante su etapa con Ducati.</p>
+                    <p>Colores: rojo, blanco, negro y amarillo fluorescente.</p>
+                    <p>Precio: S/ 1,500.00</p>
+                </div>
+                <div class="modal-footer">
+                    <a href="contacto.html" class="btn btn-success">Solicitar pedido</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalHonda" tabindex="-1" data-bs-theme="dark" aria-labelledby="tituloHonda"
+        aria-hidden="true" role="dialog">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="tituloHonda">Monotraje Honda VR46</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Diseño clásico inspirado en Honda Nastro Azzurro.</p>
+                    <p>Colores: amarillo fluorescente, blanco y negro.</p>
+                    <p>Precio: S/ 1,600.00</p>
+                </div>
+                <div class="modal-footer">
+                    <a href="contacto.html" class="btn btn-success">Solicitar pedido</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalYamaha" tabindex="-1" data-bs-theme="dark" aria-labelledby="tituloYamaha"
+        aria-hidden="true" role="dialog">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="tituloYamaha">Monotraje Yamaha VR46</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Diseño inspirado en Valentino Rossi con Movistar Yamaha.</p>
+                    <p>Colores: azul, negro y amarillo fluorescente.</p>
+                    <p>Precio: S/ 1,800.00</p>
+                </div>
+                <div class="modal-footer">
+                    <a href="contacto.html" class="btn btn-success">Solicitar pedido</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" data-bs-theme="dark" id="modalSoleluna" tabindex="-1" aria-labelledby="tituloSoleluna"
+        aria-hidden="true" role="dialog">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="tituloSoleluna">Casco AGV Soleluna</h2>
+                    <button aria-label="Cerrar" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Diseño deportivo Soleluna VR46.</p>
+                    <p>Colores: amarillo, azul, rojo y negro.</p>
+                    <p>Precio: S/ 850.00</p>
+                </div>
+                <div class="modal-footer">
+                    <a class="btn btn-success" href="contacto.html">Solicitar pedido</a>
+                    <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" data-bs-theme="dark" id="modalMugello" tabindex="-1" aria-labelledby="tituloMugello"
+        aria-hidden="true" role="dialog">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="tituloMugello">Casco AGV Mugello</h2>
+                    <button aria-label="Cerrar" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Edición inspirada en el circuito de Mugello.</p>
+                    <p>Colores: amarillo, azul y blanco con la bandera italiana.</p>
+                    <p>Precio: S/ 950.00</p>
+                </div>
+                <div class="modal-footer">
+                    <a class="btn btn-success" href="contacto.html">Solicitar pedido</a>
+                    <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" data-bs-theme="dark" id="modalVR46" tabindex="-1" aria-labelledby="tituloVR46"
+        aria-hidden="true" role="dialog">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="tituloVR46">Casco AGV VR46</h2>
+                    <button aria-label="Cerrar" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Diseño característico VR46.</p>
+                    <p>Colores: azul y amarillo con detalles blancos.</p>
+                    <p>Precio: S/ 1,100.00</p>
+                </div>
+                <div class="modal-footer">
+                    <a class="btn btn-success" href="contacto.html">Solicitar pedido</a>
+                    <button class="btn btn-secondary" data-bs-dismiss="modal" type="button">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <script>
+        const boton = document.querySelector('[data-bs-toggle="popover"]');
+        new bootstrap.Popover(boton);
+
+        const botones = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        for (let i = 0; i < botones.length; i++) {
+            new bootstrap.Tooltip(botones[i]);
+        }
+    </script>
+</body>
+</html>
